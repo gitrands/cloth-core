@@ -1,4 +1,4 @@
-# NORTHMAN — Men's Clothing E-Commerce App
+# Men's Clothing E-Commerce App
 
 A simple men's clothing e-commerce monolith built with **Spring Boot 3 (Java 21)**, **React (Vite)**, and **Neon PostgreSQL**.
 
